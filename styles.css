@@ -1,0 +1,36 @@
+.main{
+    display:flex;
+    /* border:2px solid red; */
+}
+.child1{
+    /* border: 2px solid blue; */
+    width:178px;
+    /* height:1200px; */
+}
+.child2{
+    /* border:2px solid blue; */
+    width:178px;
+    /* height:1200px; */
+}
+.sub{
+    /* border:2px solid; */
+    height:178px;
+    width:178px;
+
+}
+.child1>.sub:nth-child(odd){
+    background-color: brown;
+}
+.child2>.sub:nth-child(even){
+    background-color: brown;
+}
+img{
+    width:80%;
+    height:80%;
+}
+.child1>.sub:hover{
+    background-color: coral;
+}
+.child2>.sub:hover{
+    background-color: coral;
+}
